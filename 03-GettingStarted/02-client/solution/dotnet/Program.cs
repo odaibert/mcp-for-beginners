@@ -16,7 +16,7 @@ builder.Configuration
 var clientTransport = new StdioClientTransport(new()
 {
     Name = "Demo Server",
-    Command = $"{Path.Combine(AppContext.BaseDirectory, "../../../../", "server/bin/Debug/net9.0/server")}",
+    Command = $"{Path.Combine(AppContext.BaseDirectory, "../../../../", "server/bin/Debug/net8.0/server")}",
     Arguments = [],
 });
 
@@ -39,6 +39,7 @@ var result = await mcpClient.CallToolAsync(
     cancellationToken:CancellationToken.None);
 
 Console.WriteLine("Result: " + ((TextContentBlock)result.Content[0]).Text);
+
 
 
 
